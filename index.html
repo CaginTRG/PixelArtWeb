@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-tr="PixelArt Online — Sayılarla Piksel Boyama Mobil Oyunu (iOS & Android)" data-en="PixelArt Online — Color-by-Number Pixel Art Mobile Game (iOS & Android)">PixelArt Online — Sayılarla Piksel Boyama Mobil Oyunu (iOS & Android)</title>
-  <meta name="description" content="PixelArt Online resmi web sitesi. iOS ve Android için sayılarla piksel boyama, çok oyunculu Online odalar, Yarış modu ve ortak Tuval kolajları. Gizlilik Politikası, Destek ve Hesap Silme bilgileri." />
-  <meta property="og:title" content="PixelArt Online — Sayılarla Piksel Boyama (iOS & Android)" />
-  <meta property="og:description" content="Solo boyama, arkadaşlarla Online iş birliği, gerçek zamanlı Yarış ve ortak Tuval deneyimi. Sadece iOS ve Android mobil cihazlarda!" />
+  <title data-tr="PixelArt Online — Sayılarla Piksel Boyama" data-en="PixelArt Online — Color-by-Number Pixel Art">PixelArt Online — Sayılarla Piksel Boyama</title>
+  <meta name="description" content="PixelArt Online — Tek başına piksel boya, arkadaşlarınla canlı odalarda buluş, hız yarışlarına katıl ve ortak tuvaller oluştur." />
+  <meta property="og:title" content="PixelArt Online — Sayılarla Piksel Boyama" />
+  <meta property="og:description" content="Solo boyama, arkadaşlarla Online iş birliği, Yarış modu ve ortak Tuval deneyimi." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://cagintrg.github.io/PixelArtWeb/" />
   <meta property="og:image" content="https://cagintrg.github.io/PixelArtWeb/assets/app-icon.png" />
@@ -17,25 +17,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
-<body>
+<body id="top">
   <div class="pastel-mesh-bg" aria-hidden="true"></div>
 
   <!-- Floating Glass Capsule Nav -->
   <header class="nav-wrap">
     <nav class="glass-nav" aria-label="Ana Menü">
       <a class="brand-link" href="./index.html">
-        <span class="pixel-logo-badge" aria-hidden="true">
-          <span></span><span></span><span></span>
-          <span></span><span></span><span></span>
-          <span></span><span></span><span></span>
-        </span>
+        <img class="brand-logo-img" src="./assets/app-icon.png" alt="PixelArt Online" width="36" height="36" />
         <span>PixelArt Online</span>
       </a>
 
       <ul class="nav-links">
-        <li><a class="active" href="./index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
-        <li><a href="#modes" data-tr="Modlar" data-en="Modes">Modlar</a></li>
-        <li><a href="#screenshots" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</a></li>
+        <li><a class="active" data-section="home" href="#top" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+        <li><a data-section="modes" href="#modes" data-tr="Modlar" data-en="Modes">Modlar</a></li>
+        <li><a data-section="screenshots" href="#screenshots" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</a></li>
         <li><a href="./support.html" data-tr="Destek" data-en="Support">Destek</a></li>
         <li><a href="./privacy.html" data-tr="Gizlilik" data-en="Privacy">Gizlilik</a></li>
       </ul>
@@ -52,13 +48,13 @@
     </nav>
 
     <div id="mobileDrawer" class="mobile-drawer">
-      <a class="active" href="./index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
-      <a href="#modes" data-tr="Oyun Modları" data-en="Game Modes">Oyun Modları</a>
-      <a href="#screenshots" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</a>
-      <a href="./support.html" data-tr="Destek & SSS" data-en="Support & FAQ">Destek &amp; SSS</a>
-      <a href="./privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</a>
+      <a class="active" data-section="home" href="#top" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+      <a data-section="modes" href="#modes" data-tr="Oyun Modları" data-en="Game Modes">Oyun Modları</a>
+      <a data-section="screenshots" href="#screenshots" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</a>
+      <a href="./support.html" data-tr="Destek" data-en="Support">Destek</a>
+      <a href="./privacy.html" data-tr="Gizlilik" data-en="Privacy">Gizlilik</a>
       <a href="./delete-account.html" data-tr="Hesap Silme" data-en="Delete Account">Hesap Silme</a>
-      <a href="./terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use">Kullanım Koşulları</a>
+      <a href="./terms.html" data-tr="Koşullar" data-en="Terms">Koşullar</a>
     </div>
   </header>
 
@@ -68,62 +64,51 @@
       <div class="container hero-grid">
         <div>
           <div class="hero-app-row">
-            <img class="hero-icon-img" src="./assets/app-icon.png" alt="PixelArt Online Uygulama İkonu" width="68" height="68" />
-            <div>
-              <span class="pill-badge blue" data-tr="Resmi Mobil Uygulama Sitesi" data-en="Official Mobile App Website">Resmi Mobil Uygulama Sitesi</span>
-            </div>
+            <img class="hero-icon-img" src="./assets/app-icon.png" alt="PixelArt Online" width="68" height="68" />
+            <span class="hero-app-name">PixelArt Online</span>
           </div>
 
-          <h1 class="hero-title" data-tr-html="Sayılarla <span class='accent'>Piksel Boyama</span> Dünyasına Hoş Geldin" data-en-html="Welcome to the <span class='accent'>Color-by-Number</span> Pixel Art World">
-            Sayılarla <span class="accent">Piksel Boyama</span> Dünyasına Hoş Geldin
+          <h1 class="hero-title" data-tr-html="Sayılarla <span class='accent'>Piksel Boyama</span> Dünyası" data-en-html="Color-by-Number <span class='accent'>Pixel Art</span> World">
+            Sayılarla <span class="accent">Piksel Boyama</span> Dünyası
           </h1>
 
-          <p class="hero-subtitle" data-tr="PixelArt Online; rahatlatıcı Solo boyama, arkadaşlarınla aynı tuvalde canlı Online iş birliği, heyecanlı Yarış odaları ve ortak Tuval kolajlarını bir araya getiren iOS ve Android mobil oyunudur." data-en="PixelArt Online is an iOS & Android mobile game bringing together relaxing Solo painting, live Online co-op rooms, competitive Race matches, and collaborative Tuval sticker boards.">
-            PixelArt Online; rahatlatıcı Solo boyama, arkadaşlarınla aynı tuvalde canlı Online iş birliği, heyecanlı Yarış odaları ve ortak Tuval kolajlarını bir araya getiren iOS ve Android mobil oyunudur.
+          <p class="hero-subtitle" data-tr="Tek başına piksel resimleri boya, arkadaşlarınla aynı odada buluş, hız yarışlarına katıl ve kendi ortak tuvalini tasarla." data-en="Relax with solo pixel coloring, paint live with friends in shared rooms, race to finish first, and build sticker collages together.">
+            Tek başına piksel resimleri boya, arkadaşlarınla aynı odada buluş, hız yarışlarına katıl ve kendi ortak tuvalini tasarla.
           </p>
 
-          <div class="mobile-only-notice">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-            <span data-tr="Bilgilendirme: PixelArt Online yalnızca iOS (App Store) ve Android (Google Play) mobil cihazlar için geliştirilmiş bir oyundur; tarayıcı üzerinden oynanmaz. Bu web sitesi resmi tanıtım, destek ve gizlilik portalıdır." data-en="Notice: PixelArt Online is an exclusive mobile game for iOS (App Store) and Android (Google Play) and is not playable in a web browser. This is the official product, support, and compliance website.">
-              Bilgilendirme: PixelArt Online yalnızca iOS (App Store) ve Android (Google Play) mobil cihazlar için geliştirilmiş bir oyundur; tarayıcı üzerinden oynanmaz. Bu web sitesi resmi tanıtım, destek ve gizlilik portalıdır.
-            </span>
-          </div>
-
-          <div id="platforms" class="store-badges">
+          <div class="store-badges">
             <a class="store-badge-btn" href="#screenshots">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.89-1.03 3.01 1.1.08 2.21-.56 2.89-1.35"/></svg>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>
               <span class="store-badge-meta">
-                <small data-tr="iPhone &amp; iPad için" data-en="For iPhone &amp; iPad">iPhone &amp; iPad için</small>
-                <strong data-tr="App Store (iOS)" data-en="App Store (iOS)">App Store (iOS)</strong>
+                <small data-tr="iPhone ve iPad için" data-en="For iPhone &amp; iPad">iPhone ve iPad için</small>
+                <strong>App Store</strong>
               </span>
             </a>
 
-            <a class="store-badge-btn" href="#screenshots">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.41-1.03V2.844c0-.39.15-.75.41-1.03zm11.24 11.24l2.82 2.82-11.2 6.39 8.38-9.21zm3.78-1.97l2.57 1.47c.72.41.72 1.49 0 1.9l-2.57 1.47-3.09-3.09 3.09-1.75zm-3.78-2.14L6.47.74l11.2 6.39-2.82 1.81z"/></svg>
+            <div class="store-badge-btn coming-soon" aria-label="Google Play Yakında">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M3.61 1.81C3.23 2.21 3 2.82 3 3.62v16.76c0 .8.23 1.41.61 1.81l.1.09 9.39-9.39v-.22L3.71 1.72l-.1.09z"/>
+                <path fill="#34A853" d="M16.23 16.02l-3.13-3.13v-.22l3.13-3.13.07.04 3.71 2.11c1.06.6 1.06 1.59 0 2.19l-3.71 2.11-.07.03z"/>
+                <path fill="#FBBC04" d="M16.3 15.99L13.1 12.78 3.61 22.27c.35.37.94.42 1.6.04l11.09-6.32z"/>
+                <path fill="#EA4335" d="M16.3 8.01L5.21 1.69c-.66-.38-1.25-.33-1.6.04l9.49 9.49 3.2-3.21z"/>
+              </svg>
               <span class="store-badge-meta">
-                <small data-tr="Android cihazlar için" data-en="For Android devices">Android cihazlar için</small>
-                <strong data-tr="Google Play" data-en="Google Play">Google Play</strong>
+                <small data-tr="Yakında" data-en="Coming Soon">Yakında</small>
+                <strong>Google Play</strong>
               </span>
-            </a>
-          </div>
-
-          <div class="trust-pills">
-            <span class="pill-badge emerald" data-tr="Reklamsız Deneyim" data-en="Ad-Free Experience">Reklamsız Deneyim</span>
-            <span class="pill-badge blue" data-tr="14 Kategori • 116+ Görsel" data-en="14 Categories • 116+ Artworks">14 Kategori • 116+ Görsel</span>
-            <span class="pill-badge gold" data-tr="Türkçe &amp; English" data-en="Turkish &amp; English">Türkçe &amp; English</span>
-            <span class="pill-badge coral" data-tr="Bulut Senkronizasyonu" data-en="Cloud Sync">Bulut Senkronizasyonu</span>
+            </div>
           </div>
         </div>
 
-        <div class="hero-phones" aria-label="Uygulama Mobil Önizlemeleri">
+        <div class="hero-phones" aria-label="Uygulama Ekran Önizlemeleri">
           <div class="phone-frame hero-phone-left">
-            <img src="./assets/screenshots/screen-gameplay.png" alt="PixelArt Online Sayılarla Piksel Boyama Oynanış Ekranı" />
+            <img src="./assets/screenshots/screen-gameplay.jpg" alt="Sayılarla Piksel Boyama Ekranı" />
           </div>
           <div class="phone-frame hero-phone-main">
-            <img src="./assets/screenshots/screen-home.png" alt="PixelArt Online Ana Ekran ve Oyun Modları" />
+            <img src="./assets/screenshots/screen-home.jpg" alt="PixelArt Online Ana Ekran" />
           </div>
           <div class="phone-frame hero-phone-right">
-            <img src="./assets/screenshots/screen-online-race.png" alt="PixelArt Online Çok Oyunculu Yarış Odası Ekranı" />
+            <img src="./assets/screenshots/screen-online-race.jpg" alt="Çok Oyunculu Yarış Modu" />
           </div>
         </div>
       </div>
@@ -133,74 +118,36 @@
     <section id="modes" class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="pill-badge blue" data-tr="4 Farklı Deneyim" data-en="4 Unique Modes">4 Farklı Deneyim</span>
-            <h2 class="section-title" data-tr="Oyun Modları" data-en="Game Modes">Oyun Modları</h2>
-            <p class="section-desc" data-tr="Uygulama içindeki aynı pastel Bento renk diliyle ayrışan dört oyun moduyla ister tek başına rahatla ister arkadaşlarınla buluş." data-en="Relax solo or team up with friends across four distinct modes crafted with our pastel Bento & Glassmorphism design.">
-              Uygulama içindeki aynı pastel Bento renk diliyle ayrışan dört oyun moduyla ister tek başına rahatla ister arkadaşlarınla buluş.
-            </p>
-          </div>
+          <h2 class="section-title" data-tr="Oyun Modları" data-en="Game Modes">Oyun Modları</h2>
         </div>
 
         <div class="modes-grid">
           <article class="bento-card interactive bento-solo mode-card">
-            <div>
-              <span class="pill-badge blue" data-tr="Tek Kişilik" data-en="Single Player">Tek Kişilik</span>
-              <h3>Solo</h3>
-              <p data-tr="14 tematik kategorideki 116+ hazır piksel görseli boya ya da galerinden kendi fotoğrafını 8×8'den 128×128'e kadar piksel sanata dönüştür. İnternetsiz (çevrimdışı) modda bile kaldığın yerden devam et." data-en="Paint 116+ curated artworks across 14 categories or turn your own photos into custom 8×8–128×128 pixel puzzles. Works seamlessly even offline.">
-                14 tematik kategorideki 116+ hazır piksel görseli boya ya da galerinden kendi fotoğrafını 8×8'den 128×128'e kadar piksel sanata dönüştür. İnternetsiz (çevrimdışı) modda bile kaldığın yerden devam et.
-              </p>
-            </div>
-            <div class="mode-meta">
-              <span class="mode-chip" data-tr="Çevrimdışı Destek" data-en="Offline Ready">Çevrimdışı Destek</span>
-              <span class="mode-chip" data-tr="Özel Fotoğraf Yükleme" data-en="Custom Photo Import">Özel Fotoğraf Yükleme</span>
-              <span class="mode-chip" data-tr="Timelapse Tekrarı" data-en="Timelapse Replay">Timelapse Tekrarı</span>
-            </div>
+            <h3>Solo</h3>
+            <p data-tr="Farklı temalardaki piksel çizimleri kendi hızında boya ya da galerinden bir fotoğraf seçip piksel resme dönüştür." data-en="Color themed pixel drawings at your own pace, or turn any photo from your gallery into a custom pixel puzzle.">
+              Farklı temalardaki piksel çizimleri kendi hızında boya ya da galerinden bir fotoğraf seçip piksel resme dönüştür.
+            </p>
           </article>
 
           <article class="bento-card interactive bento-online mode-card">
-            <div>
-              <span class="pill-badge coral" data-tr="Çok Oyunculu İş Birliği" data-en="Multiplayer Co-op">Çok Oyunculu İş Birliği</span>
-              <h3>Online</h3>
-              <p data-tr="6 haneli oda kodu veya QR kod ile anında oda kur ya da arkadaşının odasına katıl. Her piksel gerçek zamanlı olarak tüm oyuncuların ekranında anında boyanır." data-en="Create or join a room instantly via 6-character code or QR scan. Every cell painted syncs live across every participant's canvas.">
-                6 haneli oda kodu veya QR kod ile anında oda kur ya da arkadaşının odasına katıl. Her piksel gerçek zamanlı olarak tüm oyuncuların ekranında anında boyanır.
-              </p>
-            </div>
-            <div class="mode-meta">
-              <span class="mode-chip" data-tr="Canlı İş Birliği" data-en="Live Collaboration">Canlı İş Birliği</span>
-              <span class="mode-chip" data-tr="QR Kod &amp; 6 Haneli Kod" data-en="QR &amp; 6-Char Code">QR Kod &amp; 6 Haneli Kod</span>
-              <span class="mode-chip" data-tr="Katkı Skor Tablosu" data-en="Contribution Scoreboard">Katkı Skor Tablosu</span>
-            </div>
+            <h3>Online</h3>
+            <p data-tr="Oda kodu veya QR kod ile arkadaşlarınla aynı odaya katıl. Her piksel dokunuşu herkesin ekranında canlı olarak görünür." data-en="Join the same room with friends using a room code or QR scan. Every painted pixel appears live on everyone's screen.">
+              Oda kodu veya QR kod ile arkadaşlarınla aynı odaya katıl. Her piksel dokunuşu herkesin ekranında canlı olarak görünür.
+            </p>
           </article>
 
           <article class="bento-card interactive bento-race mode-card">
-            <div>
-              <span class="pill-badge gold" data-tr="Rekabetçi" data-en="Competitive">Rekabetçi</span>
-              <h3 data-tr="Yarış" data-en="Race">Yarış</h3>
-              <p data-tr="Aynı piksel görseli üzerinde rakiplerinle bireysel hız yarışına çık! Üstteki canlı yarış şeridinde anlık yüzdeleri takip et; ilk %100 bitiren kupayı kazanır." data-en="Race head-to-head on the exact same pixel canvas! Track live progress percentages on the top race strip — first player to 100% claims the trophy.">
-                Aynı piksel görseli üzerinde rakiplerinle bireysel hız yarışına çık! Üstteki canlı yarış şeridinde anlık yüzdeleri takip et; ilk %100 bitiren kupayı kazanır.
-              </p>
-            </div>
-            <div class="mode-meta">
-              <span class="mode-chip" data-tr="Canlı Sıralama Şeridi" data-en="Live Standings Strip">Canlı Sıralama Şeridi</span>
-              <span class="mode-chip" data-tr="Hızlı Dokun &amp; Sürükle" data-en="Fast Tap &amp; Drag">Hızlı Dokun &amp; Sürükle</span>
-              <span class="mode-chip" data-tr="Kupa Ödülü" data-en="Winner Trophy">Kupa Ödülü</span>
-            </div>
+            <h3 data-tr="Yarış" data-en="Race">Yarış</h3>
+            <p data-tr="Aynı piksel çizimi rakiplerinle yarışarak boya. Üstteki canlı şeritten ilerleme yüzdelerini takip et; ilk bitiren kazanır." data-en="Race against others on the exact same pixel artwork. Track live progress on the top bar — first to finish wins.">
+              Aynı piksel çizimi rakiplerinle yarışarak boya. Üstteki canlı şeritten ilerleme yüzdelerini takip et; ilk bitiren kazanır.
+            </p>
           </article>
 
           <article class="bento-card interactive bento-canvas mode-card">
-            <div>
-              <span class="pill-badge emerald" data-tr="Ortak Kolaj Alanı" data-en="Shared Sticker Board">Ortak Kolaj Alanı</span>
-              <h3>Tuval</h3>
-              <p data-tr="Kütüphanende tamamladığın piksel eserleri çıkartma olarak ortak tuvale ekle; döndür, boyutlandır, aynala, katmanları sırala ve arkadaşlarınla ortak sahneler tasarla." data-en="Place your completed Library artworks as stickers onto a shared board — rotate, scale, mirror, reorder layers, and design collaborative scenes.">
-                Kütüphanende tamamladığın piksel eserleri çıkartma olarak ortak tuvale ekle; döndür, boyutlandır, aynala, katmanları sırala ve arkadaşlarınla ortak sahneler tasarla.
-              </p>
-            </div>
-            <div class="mode-meta">
-              <span class="mode-chip" data-tr="Katman &amp; Aynalama" data-en="Layers &amp; Mirror">Katman &amp; Aynalama</span>
-              <span class="mode-chip" data-tr="45° Akıllı Hizalama" data-en="45° Magnetic Snap">45° Akıllı Hizalama</span>
-              <span class="mode-chip" data-tr="PNG Dışa Aktarma" data-en="PNG Export">PNG Dışa Aktarma</span>
-            </div>
+            <h3>Tuval</h3>
+            <p data-tr="Tamamladığın eserleri çıkartma olarak ortak bir tuvale ekle, döndür, boyutlandır ve arkadaşlarınla sahneler oluştur." data-en="Place your finished artworks as stickers on a shared board, rotate and resize them, and create scenes with friends.">
+              Tamamladığın eserleri çıkartma olarak ortak bir tuvale ekle, döndür, boyutlandır ve arkadaşlarınla sahneler oluştur.
+            </p>
           </article>
         </div>
       </div>
@@ -210,236 +157,140 @@
     <section id="screenshots" class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="pill-badge coral" data-tr="Uygulama İçi Gerçek Görüntüler" data-en="Real In-App Screenshots">Uygulama İçi Gerçek Görüntüler</span>
-            <h2 class="section-title" data-tr="Mobil Deneyime Yakından Bak" data-en="Inside the Mobile Experience">Mobil Deneyime Yakından Bak</h2>
-            <p class="section-desc" data-tr="Doğrudan PixelArt Online mobil arayüzünden alınan gerçek ekran görüntüleri. Büyütmek için herhangi bir ekrana tıkla." data-en="Captured directly from the PixelArt Online mobile UI. Click any screenshot to inspect full screen.">
-              Doğrudan PixelArt Online mobil arayüzünden alınan gerçek ekran görüntüleri. Büyütmek için herhangi bir ekrana tıkla.
-            </p>
-          </div>
+          <h2 class="section-title" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</h2>
         </div>
 
         <div class="screenshots-grid">
           <article class="bento-card interactive shot-card" tabindex="0" role="button"
-            data-shot-src="./assets/screenshots/screen-home.png"
-            data-title-tr="Ana Ekran &amp; Oyun Modları"
-            data-title-en="Home Screen &amp; Game Modes"
-            data-desc-tr="Yarım kalan boyamaya tek dokunuşla devam etme kartı, Tuval kısayolu, Solo/Online/Yarış Bento kartları ve yüzen cam alt menü."
-            data-desc-en="Resume-in-progress banner, Tuval shortcut, Solo/Online/Race Bento cards, and floating frosted-glass navigation bar.">
+            data-shot-src="./assets/screenshots/screen-home.jpg"
+            data-title-tr="Ana Ekran"
+            data-title-en="Home Screen"
+            data-desc-tr="Aktif odana tek dokunuşla dön, Tuval aç veya Solo, Online ve Yarış modlarından birini seç."
+            data-desc-en="Rejoin your active room in one tap, open Tuval, or jump into Solo, Online, or Race.">
             <div class="shot-device">
-              <img src="./assets/screenshots/screen-home.png" alt="Ana Ekran ve Oyun Modları" loading="lazy" />
+              <img src="./assets/screenshots/screen-home.jpg" alt="Ana Ekran" loading="lazy" />
             </div>
             <div class="shot-caption">
-              <h3 data-tr="Ana Ekran &amp; Oyun Modları" data-en="Home Screen &amp; Game Modes">Ana Ekran &amp; Oyun Modları</h3>
-              <p data-tr="Devam eden görsel kartı, Tuval ve tüm modlara hızlı erişim." data-en="Resume banner, Tuval hub, and instant access to every mode.">Devam eden görsel kartı, Tuval ve tüm modlara hızlı erişim.</p>
+              <h3 data-tr="Ana Ekran" data-en="Home Screen">Ana Ekran</h3>
+              <p data-tr="Tüm oyun modlarına ve aktif odalara hızlı geçiş." data-en="Quick access to every game mode and active rooms.">Tüm oyun modlarına ve aktif odalara hızlı geçiş.</p>
             </div>
           </article>
 
           <article class="bento-card interactive shot-card" tabindex="0" role="button"
-            data-shot-src="./assets/screenshots/screen-solo.png"
-            data-title-tr="Solo Galeri &amp; 14 Kategori"
-            data-title-en="Solo Gallery &amp; 14 Categories"
-            data-desc-tr="Taşıtlar, Bitkiler, Canlılar, Uzay, Robotlar ve daha fazlası — ayrıca Kendi Görselini Yükle özelliği."
-            data-desc-en="Vehicles, Plants, Animals, Space, Robots, and more — plus Upload Your Own Image.">
+            data-shot-src="./assets/screenshots/screen-solo.jpg"
+            data-title-tr="Solo Galeri"
+            data-title-en="Solo Gallery"
+            data-desc-tr="Kategorilere göz at veya en üstteki seçenekten kendi fotoğrafını piksel boyamaya dönüştür."
+            data-desc-en="Browse categories or convert your own photo into pixel art from the top bar.">
             <div class="shot-device">
-              <img src="./assets/screenshots/screen-solo.png" alt="Solo Galeri ve Kategoriler" loading="lazy" />
+              <img src="./assets/screenshots/screen-solo.jpg" alt="Solo Galeri" loading="lazy" />
             </div>
             <div class="shot-caption">
-              <h3 data-tr="Solo Galeri &amp; Kategoriler" data-en="Solo Gallery &amp; Categories">Solo Galeri &amp; Kategoriler</h3>
-              <p data-tr="14 tematik raf ve özel fotoğraftan piksel sanat üretici." data-en="14 thematic shelves plus custom photo-to-pixel converter.">14 tematik raf ve özel fotoğraftan piksel sanat üretici.</p>
+              <h3 data-tr="Solo Galeri" data-en="Solo Gallery">Solo Galeri</h3>
+              <p data-tr="Tematik çizimler ve kendi fotoğrafını yükleme." data-en="Themed drawings and custom photo import.">Tematik çizimler ve kendi fotoğrafını yükleme.</p>
             </div>
           </article>
 
           <article class="bento-card interactive shot-card" tabindex="0" role="button"
-            data-shot-src="./assets/screenshots/screen-gameplay.png"
-            data-title-tr="Sayılarla Piksel Boyama"
-            data-title-en="Color-by-Number Gameplay"
-            data-desc-tr="Yakınlaştırılabilir akıcı piksel tuvali, basılı tutup sürükleyerek seri boyama, parlak ilerleme çubuğu ve numaralı renk paleti."
-            data-desc-en="Pinch-to-zoom 60 FPS canvas, hold-and-drag continuous painting, glowing progress bar, and numbered palette dock.">
+            data-shot-src="./assets/screenshots/screen-gameplay.jpg"
+            data-title-tr="Sayılarla Boyama"
+            data-title-en="Color by Number"
+            data-desc-tr="Yakınlaştır, numaralara dokun veya basılı tutup sürükleyerek kolayca boya."
+            data-desc-en="Zoom in, tap matching numbers, or press and drag to paint smoothly.">
             <div class="shot-device">
-              <img src="./assets/screenshots/screen-gameplay.png" alt="Sayılarla Piksel Boyama Ekranı" loading="lazy" />
+              <img src="./assets/screenshots/screen-gameplay.jpg" alt="Sayılarla Boyama Ekranı" loading="lazy" />
             </div>
             <div class="shot-caption">
-              <h3 data-tr="Akıcı Piksel Boyama Tuvali" data-en="Fluid Pixel Painting Canvas">Akıcı Piksel Boyama Tuvali</h3>
-              <p data-tr="Renk halkalı ilerleme göstergesi ve tek elle kolay boyama." data-en="Per-color progress rings and smooth tap-or-drag painting.">Renk halkalı ilerleme göstergesi ve tek elle kolay boyama.</p>
+              <h3 data-tr="Sayılarla Boyama" data-en="Color by Number">Sayılarla Boyama</h3>
+              <p data-tr="Akıcı yakınlaştırma ve numaralı renk paleti." data-en="Smooth zoom and numbered color palette.">Akıcı yakınlaştırma ve numaralı renk paleti.</p>
             </div>
           </article>
 
           <article class="bento-card interactive shot-card" tabindex="0" role="button"
-            data-shot-src="./assets/screenshots/screen-online-race.png"
-            data-title-tr="Çok Oyunculu Yarış Odası"
-            data-title-en="Multiplayer Race Room"
-            data-desc-tr="Üstte canlı oyuncu sıralama şeridi, avatarlar, anlık yüzde barları ve renk tamamlama bildirimleri."
-            data-desc-en="Live player standings strip at the top with avatars, real-time percentage bars, and color completion toasts.">
+            data-shot-src="./assets/screenshots/screen-online-race.jpg"
+            data-title-tr="Yarış Modu"
+            data-title-en="Race Mode"
+            data-desc-tr="Üstteki canlı sıralamadan rakiplerinin yüzdesini görerek hızlıca tamamla."
+            data-desc-en="Watch opponents' live percentages on the top bar while racing to 100%.">
             <div class="shot-device">
-              <img src="./assets/screenshots/screen-online-race.png" alt="Çok Oyunculu Yarış Ekranı" loading="lazy" />
+              <img src="./assets/screenshots/screen-online-race.jpg" alt="Yarış Modu Ekranı" loading="lazy" />
             </div>
             <div class="shot-caption">
-              <h3 data-tr="Canlı Yarış &amp; Sıralama" data-en="Live Race &amp; Standings">Canlı Yarış &amp; Sıralama</h3>
-              <p data-tr="Rakiplerle aynı anda boya ve anlık ilerlemeyi takip et." data-en="Paint simultaneously against rivals and track live progress.">Rakiplerle aynı anda boya ve anlık ilerlemeyi takip et.</p>
+              <h3 data-tr="Yarış Modu" data-en="Race Mode">Yarış Modu</h3>
+              <p data-tr="Anlık sıralama ve gerçek zamanlı hız yarışı." data-en="Live standings and real-time speed competition.">Anlık sıralama ve gerçek zamanlı hız yarışı.</p>
             </div>
           </article>
 
           <article class="bento-card interactive shot-card" tabindex="0" role="button"
-            data-shot-src="./assets/screenshots/screen-canvas.png"
-            data-title-tr="Ortak Tuval Kolaj Editörü"
-            data-title-en="Collaborative Tuval Editor"
-            data-desc-tr="Kütüphanedeki eserleri çıkartma olarak tuvale yerleştir, katmanları yönet ve arkadaşlarınla sahne oluştur."
-            data-desc-en="Arrange completed artworks as stickers, manage layers, and co-create scenes with friends.">
+            data-shot-src="./assets/screenshots/screen-canvas.jpg"
+            data-title-tr="Ortak Tuval"
+            data-title-en="Shared Tuval"
+            data-desc-tr="Kütüphanendeki bitmiş çizimleri çıkartma olarak yerleştir ve sahneler kur."
+            data-desc-en="Arrange finished artworks as stickers on a shared canvas.">
             <div class="shot-device">
-              <img src="./assets/screenshots/screen-canvas.png" alt="Ortak Tuval Editörü" loading="lazy" />
+              <img src="./assets/screenshots/screen-canvas.jpg" alt="Ortak Tuval Ekranı" loading="lazy" />
             </div>
             <div class="shot-caption">
-              <h3 data-tr="Ortak Tuval Kolaj Editörü" data-en="Collaborative Tuval Editor">Ortak Tuval Kolaj Editörü</h3>
-              <p data-tr="Canlı çıkartma konumlandırma, renk/fotoğraf arka planı ve paylaşım." data-en="Live sticker layout, color or photo backgrounds, and sharing.">Canlı çıkartma konumlandırma, renk/fotoğraf arka planı ve paylaşım.</p>
+              <h3 data-tr="Ortak Tuval" data-en="Shared Tuval">Ortak Tuval</h3>
+              <p data-tr="Çıkartmaları yerleştir, döndür ve arkadaşlarınla paylaş." data-en="Place stickers, rotate them, and share with friends.">Çıkartmaları yerleştir, döndür ve arkadaşlarınla paylaş.</p>
             </div>
           </article>
 
           <article class="bento-card interactive shot-card" tabindex="0" role="button"
-            data-shot-src="./assets/screenshots/screen-library.png"
-            data-title-tr="Tamamlanan Eserler Kütüphanesi"
-            data-title-en="Completed Artworks Library"
-            data-desc-tr="Bitirdiğin tüm piksel eserler tarih damgasıyla Kütüphanende saklanır; dilediğin an timelapse izleyebilir veya profil avatarı yapabilirsin."
-            data-desc-en="Every finished piece is archived with timestamps — watch timelapses, share replays, or set any artwork as your avatar.">
+            data-shot-src="./assets/screenshots/screen-library.jpg"
+            data-title-tr="Kütüphane"
+            data-title-en="Library"
+            data-desc-tr="Bitirdiğin tüm eserler tarihleriyle burada toplanır; timelapse izleyebilir veya profil avatarı yapabilirsin."
+            data-desc-en="All your finished artworks live here — replay timelapses or set one as your avatar.">
             <div class="shot-device">
-              <img src="./assets/screenshots/screen-library.png" alt="Tamamlanan Eserler Kütüphanesi" loading="lazy" />
+              <img src="./assets/screenshots/screen-library.jpg" alt="Kütüphane Ekranı" loading="lazy" />
             </div>
             <div class="shot-caption">
-              <h3 data-tr="Kütüphane &amp; Koleksiyon" data-en="Library &amp; Collection">Kütüphane &amp; Koleksiyon</h3>
-              <p data-tr="Tamamlanan eserler, rozetler, avatar seçimi ve timelapse tekrarı." data-en="Completed pieces, emerald badges, avatar picker, and timelapses.">Tamamlanan eserler, rozetler, avatar seçimi ve timelapse tekrarı.</p>
+              <h3 data-tr="Kütüphane" data-en="Library">Kütüphane</h3>
+              <p data-tr="Tamamlanan eserlerin, tarihleri ve tekrar videoları." data-en="Completed pieces, timestamps, and timelapse replays.">Tamamlanan eserlerin, tarihleri ve tekrar videoları.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Feature Highlights -->
+    <!-- Feature Highlights (Top 3 Only) -->
     <section id="features" class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="pill-badge emerald" data-tr="Öne Çıkan Özellikler" data-en="Key Features">Öne Çıkan Özellikler</span>
-            <h2 class="section-title" data-tr="Neden PixelArt Online?" data-en="Why PixelArt Online?">Neden PixelArt Online?</h2>
-          </div>
+          <h2 class="section-title" data-tr="Neden PixelArt Online?" data-en="Why PixelArt Online?">Neden PixelArt Online?</h2>
         </div>
 
         <div class="features-grid">
           <div class="bento-card interactive feature-card">
-            <div class="feature-icon blue">🎨</div>
-            <h3 data-tr="Özel Fotoğraftan Piksel Sanat" data-en="Custom Photo to Pixel Art">Özel Fotoğraftan Piksel Sanat</h3>
-            <p data-tr="Cihaz galerinden bir fotoğraf seç, kırp ve 8×8 ile 128×128 boyutları arasında otomatik renk paletli piksel bulmacaya dönüştür." data-en="Pick any photo from your device gallery, crop it, and convert it into a color-by-number puzzle from 8×8 up to 128×128.">
-              Cihaz galerinden bir fotoğraf seç, kırp ve 8×8 ile 128×128 boyutları arasında otomatik renk paletli piksel bulmacaya dönüştür.
+            <div class="feature-icon blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <h3 data-tr="Kendi Fotoğrafını Piksel Yap" data-en="Turn Your Photos into Pixel Art">Kendi Fotoğrafını Piksel Yap</h3>
+            <p data-tr="Galerinden bir fotoğraf seç, boyutunu ayarla ve saniyeler içinde sayılarla boyanabilir bir piksel çizime dönüştür." data-en="Pick a photo from your library, choose the grid size, and turn it into a playable color-by-number puzzle in seconds.">
+              Galerinden bir fotoğraf seç, boyutunu ayarla ve saniyeler içinde sayılarla boyanabilir bir piksel çizime dönüştür.
             </p>
           </div>
 
           <div class="bento-card interactive feature-card">
-            <div class="feature-icon coral">⚡</div>
-            <h3 data-tr="Anında QR &amp; Oda Kodu" data-en="Instant QR &amp; Room Code">Anında QR &amp; Oda Kodu</h3>
-            <p data-tr="Online odalara, Yarışlara ve Ortak Tuvallere 6 karakterli kodu yazarak veya kamerayla QR kodu okutarak saniyeler içinde katıl." data-en="Join Online rooms, Races, and Tuval boards in seconds by typing a 6-character code or scanning a QR code.">
-              Online odalara, Yarışlara ve Ortak Tuvallere 6 karakterli kodu yazarak veya kamerayla QR kodu okutarak saniyeler içinde katıl.
+            <div class="feature-icon coral" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M20 14v7"/><path d="M14 20h3"/></svg>
+            </div>
+            <h3 data-tr="QR ve Oda Koduyla Hemen Katıl" data-en="Join Instantly via QR or Code">QR ve Oda Koduyla Hemen Katıl</h3>
+            <p data-tr="Online, Yarış ve Tuval odalarına 6 haneli kodu yazarak ya da kameranla QR kodu okutarak beklemeden katıl." data-en="Enter a 6-character code or scan a QR code with your camera to join Online, Race, and Tuval sessions right away.">
+              Online, Yarış ve Tuval odalarına 6 haneli kodu yazarak ya da kameranla QR kodu okutarak beklemeden katıl.
             </p>
           </div>
 
           <div class="bento-card interactive feature-card">
-            <div class="feature-icon gold">🎬</div>
-            <h3 data-tr="Timelapse Tekrar &amp; Paylaşım" data-en="Timelapse Replay &amp; Share">Timelapse Tekrar &amp; Paylaşım</h3>
-            <p data-tr="Bir resmi tamamladığında boyama adımlarını hızlandırılmış timelapse animasyonu olarak izle ve görsel olarak paylaş." data-en="Once an artwork is finished, watch your step-by-step painting timelapse and share your creation.">
-              Bir resmi tamamladığında boyama adımlarını hızlandırılmış timelapse animasyonu olarak izle ve görsel olarak paylaş.
+            <div class="feature-icon gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <h3 data-tr="Boyama Tekrarını İzle ve Paylaş" data-en="Watch &amp; Share Timelapses">Boyama Tekrarını İzle ve Paylaş</h3>
+            <p data-tr="Bir resmi tamamladığında boyama adımlarını baştan sona hızlandırılmış video olarak izle ve paylaş." data-en="Once you finish an artwork, replay every stroke from start to finish as a timelapse and share it.">
+              Bir resmi tamamladığında boyama adımlarını baştan sona hızlandırılmış video olarak izle ve paylaş.
             </p>
           </div>
-
-          <div class="bento-card interactive feature-card">
-            <div class="feature-icon emerald">☁️</div>
-            <h3 data-tr="Cihazlar Arası Bulut Senkronizasyonu" data-en="Cross-Device Cloud Sync">Cihazlar Arası Bulut Senkronizasyonu</h3>
-            <p data-tr="Misafir olarak hızlıca başla; dilediğinde Google veya Apple hesabını bağlayarak ilerlemeni ve kütüphaneni kaybetmeden buluta taşı." data-en="Start as a Guest right away, or sign in with Google or Apple to keep your Library and progress synced across devices.">
-              Misafir olarak hızlıca başla; dilediğinde Google veya Apple hesabını bağlayarak ilerlemeni ve kütüphaneni kaybetmeden buluta taşı.
-            </p>
-          </div>
-
-          <div class="bento-card interactive feature-card">
-            <div class="feature-icon violet">📶</div>
-            <h3 data-tr="Çevrimdışı Solo Boyama" data-en="Offline Solo Painting">Çevrimdışı Solo Boyama</h3>
-            <p data-tr="İnternet bağlantın olmasa bile Solo galeride boyamaya devam et; çevrimiçi olduğunda ilerlemen otomatik olarak eşitlenir." data-en="Keep painting Solo artworks without internet access; your progress automatically syncs once you reconnect.">
-              İnternet bağlantın olmasa bile Solo galeride boyamaya devam et; çevrimiçi olduğunda ilerlemen otomatik olarak eşitlenir.
-            </p>
-          </div>
-
-          <div class="bento-card interactive feature-card">
-            <div class="feature-icon sky">🛡️</div>
-            <h3 data-tr="Gizlilik Odaklı &amp; Reklamsız" data-en="Privacy-First &amp; Ad-Free">Gizlilik Odaklı &amp; Reklamsız</h3>
-            <p data-tr="Üçüncü taraf reklam ağı, reklam takibi veya veri satışı yoktur. Hesabını ve tüm verilerini uygulama içinden tek dokunuşla silebilirsin." data-en="Zero third-party ad networks, zero cross-app tracking, and no data selling. Delete your account anytime in one tap.">
-              Üçüncü taraf reklam ağı, reklam takibi veya veri satışı yoktur. Hesabını ve tüm verilerini uygulama içinden tek dokunuşla silebilirsin.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Apple App Store & Google Play Compliance Hub -->
-    <section id="compliance" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="pill-badge blue" data-tr="App Store &amp; Google Play Uyumluluğu" data-en="App Store &amp; Google Play Compliance">App Store &amp; Google Play Uyumluluğu</span>
-            <h2 class="section-title" data-tr="Yasal Belgeler, Gizlilik &amp; Destek Merkezi" data-en="Legal, Privacy &amp; Support Center">Yasal Belgeler, Gizlilik &amp; Destek Merkezi</h2>
-            <p class="section-desc" data-tr="Apple App Store Connect ve Google Play Console yayın yükümlülükleri kapsamında gerekli tüm şeffaflık, destek ve veri yönetimi sayfalarına buradan ulaşabilirsiniz." data-en="Access all required Apple App Store Connect and Google Play Console transparency, support, and account management resources below.">
-              Apple App Store Connect ve Google Play Console yayın yükümlülükleri kapsamında gerekli tüm şeffaflık, destek ve veri yönetimi sayfalarına buradan ulaşabilirsiniz.
-            </p>
-          </div>
-        </div>
-
-        <div class="compliance-grid">
-          <article class="bento-card interactive compliance-card">
-            <div>
-              <span class="pill-badge blue" data-tr="Zorunlu Mağaza Bağlantısı" data-en="Mandatory Store URL">Zorunlu Mağaza Bağlantısı</span>
-              <h3 data-tr="Gizlilik Politikası &amp; Veri Güvenliği" data-en="Privacy Policy &amp; Data Safety">Gizlilik Politikası &amp; Veri Güvenliği</h3>
-              <p data-tr="Toplanan veriler, Kamera/Galeri izin kapsamı, Google Firebase altyapısı, App Privacy ve Google Play Veri Güvenliği özeti." data-en="Data collected, Camera/Photos permission scope, Google Firebase security, and Apple App Privacy &amp; Google Play Data Safety disclosures.">
-                Toplanan veriler, Kamera/Galeri izin kapsamı, Google Firebase altyapısı, App Privacy ve Google Play Veri Güvenliği özeti.
-              </p>
-            </div>
-            <div>
-              <a class="glossy-btn solo" href="./privacy.html" data-tr="Gizlilik Politikasını Aç" data-en="Open Privacy Policy">Gizlilik Politikasını Aç</a>
-            </div>
-          </article>
-
-          <article class="bento-card interactive compliance-card">
-            <div>
-              <span class="pill-badge danger" data-tr="Zorunlu Veri Kontrolü" data-en="Mandatory Data Control">Zorunlu Veri Kontrolü</span>
-              <h3 data-tr="Hesap ve Veri Silme Talebi" data-en="Account &amp; Data Deletion">Hesap ve Veri Silme Talebi</h3>
-              <p data-tr="Uygulama içinden anında kalıcı silme adımları (Ayarlar &gt; Hesap &gt; Hesabımı Sil) ve uygulamaya erişimi olmayanlar için web silme talebi aracı." data-en="Instant in-app deletion steps (Settings &gt; Account &gt; Delete My Account) plus a web deletion request tool without needing app access.">
-                Uygulama içinden anında kalıcı silme adımları (Ayarlar &gt; Hesap &gt; Hesabımı Sil) ve uygulamaya erişimi olmayanlar için web silme talebi aracı.
-              </p>
-            </div>
-            <div>
-              <a class="glossy-btn danger" href="./delete-account.html" data-tr="Hesap Silme Sayfası" data-en="Account Deletion Page">Hesap Silme Sayfası</a>
-            </div>
-          </article>
-
-          <article class="bento-card interactive compliance-card">
-            <div>
-              <span class="pill-badge emerald" data-tr="Destek URL" data-en="Support URL">Destek URL</span>
-              <h3 data-tr="Oyuncu Destek &amp; Sık Sorulan Sorular" data-en="Player Support &amp; FAQ">Oyuncu Destek &amp; Sık Sorulan Sorular</h3>
-              <p data-tr="Hata bildirimi, oda bağlantısı yardımı, hesap taşıma rehberi, SSS ve doğrudan geliştirici e-posta desteği (turksevm@gmail.com)." data-en="Bug reporting, multiplayer room troubleshooting, account linking guide, FAQ, and direct developer email support (turksevm@gmail.com).">
-                Hata bildirimi, oda bağlantısı yardımı, hesap taşıma rehberi, SSS ve doğrudan geliştirici e-posta desteği (turksevm@gmail.com).
-              </p>
-            </div>
-            <div>
-              <a class="glossy-btn canvas" href="./support.html" data-tr="Destek Merkezine Git" data-en="Go to Support Center">Destek Merkezine Git</a>
-            </div>
-          </article>
-
-          <article class="bento-card interactive compliance-card">
-            <div>
-              <span class="pill-badge gold" data-tr="Kullanım Şartları" data-en="Terms of Service">Kullanım Şartları</span>
-              <h3 data-tr="Kullanım Koşulları &amp; Topluluk Kuralları" data-en="Terms of Use &amp; Community Rules">Kullanım Koşulları &amp; Topluluk Kuralları</h3>
-              <p data-tr="Uygulama lisansı, özel görseller ve ortak Tuval kullanıcı içerikleri için telif/saygı kuralları ve sorumluluk çerçevesi." data-en="App license terms, user-generated content rules for custom artworks and shared Tuval boards, and fair multiplayer conduct.">
-                Uygulama lisansı, özel görseller ve ortak Tuval kullanıcı içerikleri için telif/saygı kuralları ve sorumluluk çerçevesi.
-              </p>
-            </div>
-            <div>
-              <a class="glossy-btn race" href="./terms.html" data-tr="Koşulları İncele" data-en="Read Terms of Use">Koşulları İncele</a>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -453,7 +304,7 @@
         <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Kapat">✕</button>
       </div>
       <div class="lightbox-img-wrap">
-        <img id="lightboxImg" src="./assets/screenshots/screen-home.png" alt="PixelArt Online Ekran Görüntüsü" />
+        <img id="lightboxImg" src="./assets/screenshots/screen-home.jpg" alt="PixelArt Online Ekran Görüntüsü" />
       </div>
       <p id="lightboxDesc" style="margin:0;font-size:13.5px;color:#475569;"></p>
       <div class="lightbox-nav">
@@ -468,23 +319,19 @@
     <div class="container">
       <div class="bento-card footer-card">
         <div class="footer-brand">
-          <span class="pixel-logo-badge" aria-hidden="true">
-            <span></span><span></span><span></span>
-            <span></span><span></span><span></span>
-            <span></span><span></span><span></span>
-          </span>
+          <img class="brand-logo-img" src="./assets/app-icon.png" alt="PixelArt Online" width="36" height="36" />
           <div>
             <strong>PixelArt Online</strong>
-            <small data-tr="© 2026 PixelArt Online • iOS &amp; Android Mobil Oyunu • turksevm@gmail.com" data-en="© 2026 PixelArt Online • iOS &amp; Android Mobile Game • turksevm@gmail.com">© 2026 PixelArt Online • iOS &amp; Android Mobil Oyunu • turksevm@gmail.com</small>
+            <small>© 2026 PixelArt Online • turksevm@gmail.com</small>
           </div>
         </div>
 
         <nav class="footer-links" aria-label="Alt Bağlantılar">
           <a href="./index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
-          <a href="./privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</a>
+          <a href="./privacy.html" data-tr="Gizlilik" data-en="Privacy">Gizlilik</a>
           <a href="./delete-account.html" data-tr="Hesap Silme" data-en="Delete Account">Hesap Silme</a>
           <a href="./support.html" data-tr="Destek" data-en="Support">Destek</a>
-          <a href="./terms.html" data-tr="Kullanım Koşulları" data-en="Terms">Kullanım Koşulları</a>
+          <a href="./terms.html" data-tr="Koşullar" data-en="Terms">Koşullar</a>
         </nav>
       </div>
     </div>

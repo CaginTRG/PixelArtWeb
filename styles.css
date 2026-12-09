@@ -52,9 +52,6 @@
   --canvas-btn: linear-gradient(180deg, #47A77E 0%, #2E8963 100%);
   --canvas-shadow: 0 8px 20px rgba(46, 137, 99, 0.25);
 
-  --success-btn: linear-gradient(180deg, #22C55E 0%, #15A34A 100%);
-  --success-shadow: 0 8px 20px rgba(21, 163, 74, 0.28);
-
   --danger-btn: linear-gradient(180deg, #FF8585 0%, #FF5C6C 100%);
   --danger-shadow: 0 8px 20px rgba(255, 92, 108, 0.30);
 
@@ -171,35 +168,14 @@ img {
   flex-shrink: 0;
 }
 
-/* Glossy 3x3 pixel grid app icon matching PixelAppLogoIcon */
-.pixel-logo-badge {
-  width: 38px;
-  height: 38px;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #4F8BFF 0%, #5D66F8 50%, #8358F5 100%);
-  border: 1.2px solid rgba(255, 255, 255, 0.6);
-  box-shadow: 0 6px 16px rgba(79, 109, 248, 0.34);
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2.2px;
-  padding: 8.5px;
+.brand-logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 12px rgba(59, 102, 245, 0.20);
+  object-fit: cover;
   flex-shrink: 0;
-}
-
-.pixel-logo-badge span {
-  border-radius: 2px;
-  background: rgba(255, 255, 255, 0.66);
-}
-
-.pixel-logo-badge span:nth-child(1),
-.pixel-logo-badge span:nth-child(9) {
-  background: rgba(255, 255, 255, 0.96);
-}
-
-.pixel-logo-badge span:nth-child(3),
-.pixel-logo-badge span:nth-child(5),
-.pixel-logo-badge span:nth-child(7) {
-  background: rgba(255, 255, 255, 0.86);
 }
 
 .nav-links {
@@ -334,27 +310,6 @@ img {
 .bento-race { background: var(--race-card); }
 .bento-canvas { background: var(--canvas-card); }
 
-.pill-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 6px 13px;
-  border-radius: var(--radius-pill);
-  background: rgba(255, 255, 255, 0.88);
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
-  font-size: 12.5px;
-  font-weight: 800;
-  color: var(--text-primary);
-  letter-spacing: -0.01em;
-}
-
-.pill-badge.blue { color: var(--primary); }
-.pill-badge.coral { color: #E8513E; }
-.pill-badge.gold { color: #C97208; }
-.pill-badge.emerald { color: #1E7551; }
-.pill-badge.danger { color: #DC2626; }
-
 .glossy-btn {
   position: relative;
   display: inline-flex;
@@ -371,7 +326,7 @@ img {
   letter-spacing: -0.01em;
   cursor: pointer;
   overflow: hidden;
-  transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease;
+  transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
   text-decoration: none;
 }
 
@@ -386,20 +341,21 @@ img {
   pointer-events: none;
 }
 
-.glossy-btn:hover {
+.glossy-btn:hover:not(:disabled) {
   transform: translateY(-1px);
   filter: brightness(1.03);
 }
 
-.glossy-btn:active {
+.glossy-btn:active:not(:disabled) {
   transform: translateY(0);
 }
 
+.glossy-btn:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
 .glossy-btn.solo { background: var(--solo-btn); box-shadow: var(--solo-shadow); }
-.glossy-btn.online { background: var(--online-btn); box-shadow: var(--online-shadow); }
-.glossy-btn.race { background: var(--race-btn); box-shadow: var(--race-shadow); }
-.glossy-btn.canvas { background: var(--canvas-btn); box-shadow: var(--canvas-shadow); }
-.glossy-btn.success { background: var(--success-btn); box-shadow: var(--success-shadow); }
 .glossy-btn.danger { background: var(--danger-btn); box-shadow: var(--danger-shadow); }
 
 .glass-btn {
@@ -435,7 +391,7 @@ img {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.08fr 0.92fr;
+  grid-template-columns: 1.06fr 0.94fr;
   gap: 28px;
   align-items: center;
 }
@@ -444,7 +400,7 @@ img {
   display: flex;
   align-items: center;
   gap: 14px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .hero-icon-img {
@@ -453,7 +409,15 @@ img {
   border-radius: 20px;
   border: 2px solid #FFFFFF;
   box-shadow: 0 10px 26px rgba(59, 102, 245, 0.22);
+  object-fit: cover;
   flex-shrink: 0;
+}
+
+.hero-app-name {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
 }
 
 .hero-title {
@@ -473,40 +437,25 @@ img {
 }
 
 .hero-subtitle {
-  margin: 0 0 20px;
+  margin: 0 0 24px;
   font-size: 16.5px;
   line-height: 1.65;
   color: var(--text-secondary);
   font-weight: 500;
-  max-width: 56ch;
-}
-
-.mobile-only-notice {
-  display: flex;
-  align-items: flex-start;
-  gap: 11px;
-  padding: 13px 16px;
-  border-radius: 18px;
-  background: rgba(236, 243, 255, 0.85);
-  border: 1.2px solid rgba(59, 102, 245, 0.20);
-  margin-bottom: 22px;
-  font-size: 13.5px;
-  color: #1E3A8A;
-  font-weight: 600;
+  max-width: 52ch;
 }
 
 .store-badges {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 22px;
 }
 
 .store-badge-btn {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  padding: 10px 18px;
+  gap: 12px;
+  padding: 11px 20px;
   border-radius: 18px;
   background: #0F172A;
   color: #FFFFFF;
@@ -520,28 +469,34 @@ img {
   box-shadow: 0 14px 28px rgba(15, 23, 42, 0.22);
 }
 
+.store-badge-btn.coming-soon {
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--text-primary);
+  border: 1.25px solid rgba(216, 226, 245, 0.95);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.store-badge-btn svg {
+  display: block;
+  flex-shrink: 0;
+}
+
 .store-badge-meta {
   display: flex;
   flex-direction: column;
-  line-height: 1.15;
+  line-height: 1.18;
 }
 
 .store-badge-meta small {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   opacity: 0.78;
 }
 
 .store-badge-meta strong {
-  font-size: 14.5px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: -0.01em;
-}
-
-.trust-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
 }
 
 /* Hero Trio Phone Showcase */
@@ -607,16 +562,11 @@ img {
 }
 
 .section-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 14px;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 .section-title {
-  margin: 8px 0 6px;
+  margin: 0 0 6px;
   font-size: clamp(24px, 3vw, 32px);
   font-weight: 900;
   letter-spacing: -0.03em;
@@ -627,7 +577,7 @@ img {
   margin: 0;
   font-size: 15px;
   color: var(--text-secondary);
-  max-width: 62ch;
+  max-width: 60ch;
 }
 
 .modes-grid {
@@ -639,13 +589,12 @@ img {
 .mode-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 220px;
+  justify-content: flex-start;
+  gap: 8px;
 }
 
 .mode-card h3 {
-  margin: 12px 0 6px;
+  margin: 0;
   font-size: 22px;
   font-weight: 900;
   letter-spacing: -0.025em;
@@ -656,21 +605,6 @@ img {
   font-size: 14.5px;
   color: #334155;
   font-weight: 500;
-}
-
-.mode-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.mode-chip {
-  font-size: 12px;
-  font-weight: 700;
-  padding: 5px 11px;
-  border-radius: var(--radius-pill);
-  background: rgba(255, 255, 255, 0.72);
-  color: var(--text-primary);
 }
 
 /* ==========================================================================
@@ -724,7 +658,7 @@ img {
 }
 
 /* ==========================================================================
-   Features Bento Grid
+   Features Bento Grid (Top 3 Cards)
    ========================================================================== */
 
 .features-grid {
@@ -741,15 +675,11 @@ img {
   align-items: center;
   justify-content: center;
   margin-bottom: 14px;
-  font-size: 20px;
 }
 
 .feature-icon.blue { background: rgba(59, 102, 245, 0.12); color: var(--primary); }
 .feature-icon.coral { background: rgba(255, 107, 87, 0.14); color: #E8513E; }
 .feature-icon.gold { background: rgba(232, 146, 23, 0.14); color: #C97208; }
-.feature-icon.emerald { background: rgba(46, 137, 99, 0.14); color: #1E7551; }
-.feature-icon.violet { background: rgba(139, 92, 246, 0.14); color: #7C3AED; }
-.feature-icon.sky { background: rgba(14, 165, 233, 0.14); color: #0284C7; }
 
 .feature-card h3 {
   margin: 0 0 6px;
@@ -764,35 +694,6 @@ img {
 }
 
 /* ==========================================================================
-   Compliance & Legal Hub
-   ========================================================================== */
-
-.compliance-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-
-.compliance-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 14px;
-}
-
-.compliance-card h3 {
-  margin: 8px 0 6px;
-  font-size: 18px;
-  font-weight: 800;
-}
-
-.compliance-card p {
-  margin: 0;
-  font-size: 14px;
-  color: var(--text-secondary);
-}
-
-/* ==========================================================================
    Subpages (Privacy, Delete Account, Support, Terms)
    ========================================================================== */
 
@@ -801,7 +702,7 @@ img {
 }
 
 .page-hero h1 {
-  margin: 12px 0 8px;
+  margin: 0 0 8px;
   font-size: clamp(26px, 3.5vw, 38px);
   font-weight: 900;
   letter-spacing: -0.03em;
@@ -814,11 +715,11 @@ img {
   max-width: 64ch;
 }
 
-.meta-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 16px;
+.page-meta-line {
+  margin-top: 10px !important;
+  font-size: 13.5px !important;
+  color: var(--text-muted) !important;
+  font-weight: 600;
 }
 
 .doc-stack {
@@ -835,12 +736,6 @@ img {
   align-items: center;
   gap: 10px;
   color: var(--text-primary);
-}
-
-.doc-card h3 {
-  margin: 16px 0 6px;
-  font-size: 15px;
-  font-weight: 800;
 }
 
 .doc-card p,
@@ -889,7 +784,7 @@ img {
   border-bottom: none;
 }
 
-/* Forms */
+/* Forms & File Upload */
 .bento-form {
   display: grid;
   gap: 14px;
@@ -932,6 +827,71 @@ img {
   box-shadow: 0 0 0 3px rgba(59, 102, 245, 0.14);
 }
 
+.file-upload-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  border: 1.3px dashed #C7D5EC;
+  background: rgba(248, 250, 252, 0.85);
+}
+
+.file-input-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.file-upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: #FFFFFF;
+  border: 1px solid #D9E2F1;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.file-upload-btn:hover {
+  background: #F1F5F9;
+  border-color: var(--primary);
+}
+
+.file-name {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.file-clear-btn {
+  display: none;
+  margin-left: auto;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid #FECACA;
+  background: #FEF2F2;
+  color: #DC2626;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.file-clear-btn.visible {
+  display: inline-flex;
+}
+
 .form-actions {
   display: flex;
   flex-wrap: wrap;
@@ -939,18 +899,26 @@ img {
   align-items: center;
 }
 
-.toast-inline {
+.form-status {
   display: none;
-  padding: 10px 14px;
+  padding: 12px 15px;
   border-radius: 14px;
-  background: rgba(22, 163, 74, 0.12);
-  color: #15803D;
-  font-size: 13.5px;
+  font-size: 13.8px;
   font-weight: 700;
 }
 
-.toast-inline.visible {
+.form-status.success {
   display: block;
+  background: rgba(22, 163, 74, 0.12);
+  color: #15803D;
+  border: 1px solid rgba(22, 163, 74, 0.25);
+}
+
+.form-status.error {
+  display: block;
+  background: rgba(239, 68, 68, 0.10);
+  color: #B91C1C;
+  border: 1px solid rgba(239, 68, 68, 0.24);
 }
 
 /* FAQ Accordion */
@@ -1158,7 +1126,6 @@ img {
   }
 
   .modes-grid,
-  .compliance-grid,
   .screenshots-grid,
   .features-grid,
   .form-row-2 {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-tr="PixelArt Online — Hesap ve Veri Silme" data-en="PixelArt Online — Account & Data Deletion">PixelArt Online — Hesap ve Veri Silme</title>
-  <meta name="description" content="PixelArt Online hesap ve kişisel veri silme sayfası. Uygulama içinden anında silme adımları ve web üzerinden hesap silme talebi." />
+  <meta name="description" content="PixelArt Online hesabını ve kayıtlı verilerini uygulama içinden veya web formuyla kalıcı olarak sil." />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="apple-touch-icon" href="./assets/app-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,20 +18,16 @@
   <header class="nav-wrap">
     <nav class="glass-nav" aria-label="Ana Menü">
       <a class="brand-link" href="./index.html">
-        <span class="pixel-logo-badge" aria-hidden="true">
-          <span></span><span></span><span></span>
-          <span></span><span></span><span></span>
-          <span></span><span></span><span></span>
-        </span>
+        <img class="brand-logo-img" src="./assets/app-icon.png" alt="PixelArt Online" width="36" height="36" />
         <span>PixelArt Online</span>
       </a>
 
       <ul class="nav-links">
         <li><a href="./index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+        <li><a href="./index.html#modes" data-tr="Modlar" data-en="Modes">Modlar</a></li>
+        <li><a href="./index.html#screenshots" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</a></li>
         <li><a href="./support.html" data-tr="Destek" data-en="Support">Destek</a></li>
         <li><a href="./privacy.html" data-tr="Gizlilik" data-en="Privacy">Gizlilik</a></li>
-        <li><a class="active" href="./delete-account.html" data-tr="Hesap Silme" data-en="Delete Account">Hesap Silme</a></li>
-        <li><a href="./terms.html" data-tr="Koşullar" data-en="Terms">Koşullar</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -47,25 +43,22 @@
 
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="./index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
-      <a href="./support.html" data-tr="Destek &amp; SSS" data-en="Support &amp; FAQ">Destek &amp; SSS</a>
-      <a href="./privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</a>
+      <a href="./index.html#modes" data-tr="Oyun Modları" data-en="Game Modes">Oyun Modları</a>
+      <a href="./index.html#screenshots" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</a>
+      <a href="./support.html" data-tr="Destek" data-en="Support">Destek</a>
+      <a href="./privacy.html" data-tr="Gizlilik" data-en="Privacy">Gizlilik</a>
       <a class="active" href="./delete-account.html" data-tr="Hesap Silme" data-en="Delete Account">Hesap Silme</a>
-      <a href="./terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use">Kullanım Koşulları</a>
+      <a href="./terms.html" data-tr="Koşullar" data-en="Terms">Koşullar</a>
     </div>
   </header>
 
   <main>
     <section class="page-hero">
       <div class="container container-narrow">
-        <span class="pill-badge danger" data-tr="Google Play &amp; App Store Veri Kontrolü" data-en="Google Play &amp; App Store Data Control">Google Play &amp; App Store Veri Kontrolü</span>
-        <h1 data-tr="PixelArt Online — Hesap ve Veri Silme" data-en="PixelArt Online — Account &amp; Data Deletion">PixelArt Online — Hesap ve Veri Silme</h1>
-        <p data-tr="Apple App Store ve Google Play Veri Güvenliği kuralları gereğince PixelArt Online hesabını ve hesabına bağlı tüm kişisel verileri istediğin zaman kalıcı olarak silebilirsin." data-en="In accordance with Apple App Store and Google Play Data Safety standards, you can permanently delete your PixelArt Online account and all associated personal data at any time.">
-          Apple App Store ve Google Play Veri Güvenliği kuralları gereğince PixelArt Online hesabını ve hesabına bağlı tüm kişisel verileri istediğin zaman kalıcı olarak silebilirsin.
+        <h1 data-tr="Hesap ve Veri Silme" data-en="Account &amp; Data Deletion">Hesap ve Veri Silme</h1>
+        <p data-tr="PixelArt Online hesabını ve hesabına bağlı tüm oyun verilerini istediğin zaman kalıcı olarak silebilirsin." data-en="You can permanently delete your PixelArt Online account and all associated game data whenever you want.">
+          PixelArt Online hesabını ve hesabına bağlı tüm oyun verilerini istediğin zaman kalıcı olarak silebilirsin.
         </p>
-        <div class="meta-strip">
-          <span class="pill-badge emerald" data-tr="Uygulama İçi: Anında Silinir" data-en="In-App: Deleted Immediately">Uygulama İçi: Anında Silinir</span>
-          <span class="pill-badge blue" data-tr="E-posta Talebi: En Geç 7 Gün" data-en="Email Request: Within 7 Days">E-posta Talebi: En Geç 7 Gün</span>
-        </div>
       </div>
     </section>
 
@@ -73,57 +66,57 @@
       <div class="container container-narrow doc-stack">
 
         <article class="bento-card doc-card">
-          <h2 data-tr="1. Uygulama İçinden Anında Silme (Önerilen)" data-en="1. Instant In-App Deletion (Recommended)">1. Uygulama İçinden Anında Silme (Önerilen)</h2>
-          <p data-tr="Hesabını dondurmak yerine kalıcı olarak kaldırmak için mobil uygulamadan şu adımları izle:" data-en="Follow these steps inside the PixelArt Online mobile app to permanently delete your account immediately:">
-            Hesabını dondurmak yerine kalıcı olarak kaldırmak için mobil uygulamadan şu adımları izle:
+          <h2 data-tr="1. Uygulama İçinden Anında Silme" data-en="1. Delete Instantly in the App">1. Uygulama İçinden Anında Silme</h2>
+          <p data-tr="En hızlı yol uygulama içindeki hesap silme seçeneğini kullanmaktır:" data-en="The fastest way is directly inside the app:">
+            En hızlı yol uygulama içindeki hesap silme seçeneğini kullanmaktır:
           </p>
           <ol>
-            <li data-tr-html="PixelArt Online uygulamasını aç ve yüzen alt menüden <strong>Ayarlar</strong> sekmesine dokun." data-en-html="Open the PixelArt Online app and tap the <strong>Settings</strong> tab in the bottom bar.">
-              PixelArt Online uygulamasını aç ve yüzen alt menüden <strong>Ayarlar</strong> sekmesine dokun.
+            <li data-tr-html="Uygulamayı aç ve alt menüden <strong>Ayarlar</strong> sekmesine dokun." data-en-html="Open PixelArt Online and tap the <strong>Settings</strong> tab in the bottom bar.">
+              Uygulamayı aç ve alt menüden <strong>Ayarlar</strong> sekmesine dokun.
             </li>
-            <li data-tr-html="<strong>Hesap</strong> kartı altındaki kırmızı <strong>Hesabımı Sil</strong> butonuna dokun." data-en-html="Under the <strong>Account</strong> card, tap the red <strong>Delete My Account</strong> button.">
-              <strong>Hesap</strong> kartı altındaki kırmızı <strong>Hesabımı Sil</strong> butonuna dokun.
+            <li data-tr-html="<strong>Hesap</strong> bölümündeki kırmızı <strong>Hesabımı Sil</strong> butonuna dokun." data-en-html="Under <strong>Account</strong>, tap the red <strong>Delete My Account</strong> button.">
+              <strong>Hesap</strong> bölümündeki kırmızı <strong>Hesabımı Sil</strong> butonuna dokun.
             </li>
-            <li data-tr-html="Açılan onay penceresinde <strong>Kalıcı Olarak Sil</strong> seçeneğini onayla." data-en-html="Confirm by tapping <strong>Permanently Delete</strong> in the confirmation dialog.">
-              Açılan onay penceresinde <strong>Kalıcı Olarak Sil</strong> seçeneğini onayla.
+            <li data-tr-html="Onay penceresinde <strong>Kalıcı Olarak Sil</strong> seçeneğine dokun." data-en-html="Confirm by tapping <strong>Permanently Delete</strong>.">
+              Onay penceresinde <strong>Kalıcı Olarak Sil</strong> seçeneğine dokun.
             </li>
           </ol>
-          <p style="margin-top:10px;" data-tr="İşlem onaylandığında Firebase kimliğin, bulut verilerin ve cihazdaki yerel önbelleğin anında silinir ve oturumun kapatılır." data-en="Once confirmed, your Firebase identity, cloud records, and local device cache are erased immediately and you are signed out.">
-            İşlem onaylandığında Firebase kimliğin, bulut verilerin ve cihazdaki yerel önbelleğin anında silinir ve oturumun kapatılır.
+          <p style="margin-top:10px;" data-tr="Onayladığın anda hesabın, bulut kayıtların ve cihazındaki veriler hemen silinir." data-en="As soon as you confirm, your account, cloud progress, and local device cache are erased immediately.">
+            Onayladığın anda hesabın, bulut kayıtların ve cihazındaki veriler hemen silinir.
           </p>
         </article>
 
         <article class="bento-card doc-card">
-          <h2 data-tr="2. Silinen ve Saklanan Verilerin Kapsamı" data-en="2. Scope of Deleted vs. Retained Data">2. Silinen ve Saklanan Verilerin Kapsamı</h2>
+          <h2 data-tr="2. Hangi Veriler Silinir?" data-en="2. What Gets Deleted?">2. Hangi Veriler Silinir?</h2>
           <div class="data-table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th data-tr="Veri Türü" data-en="Data Type">Veri Türü</th>
-                  <th data-tr="Durum" data-en="Action Taken">Durum</th>
+                  <th data-tr="Veri" data-en="Data">Veri</th>
+                  <th data-tr="Ne Olur?" data-en="Result">Ne Olur?</th>
                   <th data-tr="Süre" data-en="Timeline">Süre</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td data-tr="Firebase Auth UID &amp; oturum belirteçleri" data-en="Firebase Auth UID &amp; session tokens">Firebase Auth UID &amp; oturum belirteçleri</td>
+                  <td data-tr="Kullanıcı kimliğin ve oturum bilgilerin" data-en="Your user ID and sign-in session">Kullanıcı kimliğin ve oturum bilgilerin</td>
                   <td><strong style="color:#DC2626;" data-tr="Kalıcı Olarak Silinir" data-en="Permanently Deleted">Kalıcı Olarak Silinir</strong></td>
-                  <td data-tr="Anında (veya talepten en geç 7 gün)" data-en="Immediate (or max 7 days via email)">Anında (veya talepten en geç 7 gün)</td>
+                  <td data-tr="Uygulamada anında (form ile en geç 7 gün)" data-en="Immediately in-app (within 7 days via form)">Uygulamada anında (form ile en geç 7 gün)</td>
                 </tr>
                 <tr>
-                  <td data-tr="Oyuncu adı, e-posta, avatar, dil &amp; titreşim ayarları" data-en="Player name, email, avatar, language &amp; vibration settings">Oyuncu adı, e-posta, avatar, dil &amp; titreşim ayarları</td>
+                  <td data-tr="Oyuncu adın, e-posta, avatar, dil ve titreşim ayarların" data-en="Player name, email, avatar, language &amp; vibration settings">Oyuncu adın, e-posta, avatar, dil ve titreşim ayarların</td>
                   <td><strong style="color:#DC2626;" data-tr="Kalıcı Olarak Silinir" data-en="Permanently Deleted">Kalıcı Olarak Silinir</strong></td>
-                  <td data-tr="Anında (veya talepten en geç 7 gün)" data-en="Immediate (or max 7 days via email)">Anında (veya talepten en geç 7 gün)</td>
+                  <td data-tr="Uygulamada anında (form ile en geç 7 gün)" data-en="Immediately in-app (within 7 days via form)">Uygulamada anında (form ile en geç 7 gün)</td>
                 </tr>
                 <tr>
-                  <td data-tr="Solo ilerlemeler, Kütüphane eserleri &amp; özel görseller" data-en="Solo progress, Library completions &amp; custom artworks">Solo ilerlemeler, Kütüphane eserleri &amp; özel görseller</td>
+                  <td data-tr="Boyama ilerlemelerin, Kütüphanen ve özel çizimlerin" data-en="Coloring progress, Library, and custom artworks">Boyama ilerlemelerin, Kütüphanen ve özel çizimlerin</td>
                   <td><strong style="color:#DC2626;" data-tr="Kalıcı Olarak Silinir" data-en="Permanently Deleted">Kalıcı Olarak Silinir</strong></td>
-                  <td data-tr="Anında (veya talepten en geç 7 gün)" data-en="Immediate (or max 7 days via email)">Anında (veya talepten en geç 7 gün)</td>
+                  <td data-tr="Uygulamada anında (form ile en geç 7 gün)" data-en="Immediately in-app (within 7 days via form)">Uygulamada anında (form ile en geç 7 gün)</td>
                 </tr>
                 <tr>
-                  <td data-tr="Saklanan Kişisel Veri / Reklam Profili" data-en="Retained Personal Data / Ad Profiles">Saklanan Kişisel Veri / Reklam Profili</td>
-                  <td><strong style="color:#16A34A;" data-tr="Saklanmaz (Yok)" data-en="None Retained">Saklanmaz (Yok)</strong></td>
-                  <td data-tr="Silme sonrası sıfır kişisel veri tutulur" data-en="Zero personal data retained after deletion">Silme sonrası sıfır kişisel veri tutulur</td>
+                  <td data-tr="Geriye kalan kişisel bilgi" data-en="Remaining personal data">Geriye kalan kişisel bilgi</td>
+                  <td><strong style="color:#16A34A;" data-tr="Hiçbir şey saklanmaz" data-en="Nothing is kept">Hiçbir şey saklanmaz</strong></td>
+                  <td data-tr="Silme sonrası tüm kişisel kayıtlar temizlenir" data-en="Zero personal data remains after deletion">Silme sonrası tüm kişisel kayıtlar temizlenir</td>
                 </tr>
               </tbody>
             </table>
@@ -131,45 +124,46 @@
         </article>
 
         <article class="bento-card doc-card">
-          <h2 data-tr="3. Uygulamaya Erişemeyenler İçin Web / E-posta Silme Talebi" data-en="3. Web / Email Deletion Request (Without App Access)">3. Uygulamaya Erişemeyenler İçin Web / E-posta Silme Talebi</h2>
-          <p data-tr-html="Uygulama cihazından kaldırılmışsa veya hesabına erişemiyorsan aşağıdaki formu doldurarak doğrudan <a href='mailto:turksevm@gmail.com'>turksevm@gmail.com</a> adresine hazır silme talebi gönderebilirsin. Talepler kimlik doğrulamanın ardından en geç <strong>7 gün</strong> içinde tamamlanır." data-en-html="If the app is uninstalled or you cannot access your account, fill out the form below to send a formatted deletion request directly to <a href='mailto:turksevm@gmail.com'>turksevm@gmail.com</a>. Requests are processed within at most <strong>7 days</strong> after verification.">
-            Uygulama cihazından kaldırılmışsa veya hesabına erişemiyorsan aşağıdaki formu doldurarak doğrudan <a href="mailto:turksevm@gmail.com">turksevm@gmail.com</a> adresine hazır silme talebi gönderebilirsin. Talepler kimlik doğrulamanın ardından en geç <strong>7 gün</strong> içinde tamamlanır.
+          <h2 data-tr="3. Uygulamaya Erişemiyorsan Silme Talebi Gönder" data-en="3. Request Deletion Without App Access">3. Uygulamaya Erişemiyorsan Silme Talebi Gönder</h2>
+          <p data-tr-html="Uygulamayı sildiysen veya hesabına giremiyorsan aşağıdaki formu doldurman yeterli. Talebin doğrudan <a href='mailto:turksevm@gmail.com'>turksevm@gmail.com</a> adresine iletilir ve en geç <strong>7 gün</strong> içinde tamamlanır." data-en-html="If you uninstalled the app or cannot sign in, fill out the form below. Your request goes straight to <a href='mailto:turksevm@gmail.com'>turksevm@gmail.com</a> and is completed within <strong>7 days</strong>.">
+            Uygulamayı sildiysen veya hesabına giremiyorsan aşağıdaki formu doldurman yeterli. Talebin doğrudan <a href="mailto:turksevm@gmail.com">turksevm@gmail.com</a> adresine iletilir ve en geç <strong>7 gün</strong> içinde tamamlanır.
           </p>
 
           <form id="deleteRequestForm" class="bento-form">
+            <input type="hidden" name="_subject" value="PixelArt Online Hesap Silme Talebi" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" id="delReplyTo" name="_replyto" value="" />
+
             <div class="form-row-2">
               <div class="field">
                 <label for="delName" data-tr="Oyuncu Adı" data-en="Player Name">Oyuncu Adı</label>
-                <input id="delName" type="text" required data-tr-placeholder="Örn: Çağ" data-en-placeholder="e.g. Alex" placeholder="Örn: Çağ" />
+                <input id="delName" name="Oyuncu Adı" type="text" required data-tr-placeholder="Oyundaki adın" data-en-placeholder="Your in-game name" placeholder="Oyundaki adın" />
               </div>
               <div class="field">
-                <label for="delEmail" data-tr="Kayıtlı E-posta Adresi" data-en="Registered Email Address">Kayıtlı E-posta Adresi</label>
-                <input id="delEmail" type="email" required data-tr-placeholder="ornek@mail.com" data-en-placeholder="you@example.com" placeholder="ornek@mail.com" />
+                <label for="delEmail" data-tr="Kayıtlı E-posta Adresi" data-en="Registered Email">Kayıtlı E-posta Adresi</label>
+                <input id="delEmail" name="E-posta" type="email" required data-tr-placeholder="ornek@mail.com" data-en-placeholder="you@example.com" placeholder="ornek@mail.com" />
               </div>
             </div>
 
             <div class="form-row-2">
               <div class="field">
                 <label for="delMethod" data-tr="Giriş Yöntemi" data-en="Sign-In Method">Giriş Yöntemi</label>
-                <select id="delMethod">
-                  <option value="Google">Google Sign-In</option>
+                <select id="delMethod" name="Giriş Yöntemi">
                   <option value="Apple">Sign in with Apple</option>
-                  <option value="Guest" data-tr="Misafir Hesabı" data-en="Guest Account">Misafir Hesabı</option>
+                  <option value="Google">Google Sign-In</option>
+                  <option value="Misafir" data-tr="Misafir Hesabı" data-en="Guest Account">Misafir Hesabı</option>
                 </select>
               </div>
               <div class="field">
-                <label for="delNote" data-tr="Ek Not (İsteğe Bağlı)" data-en="Additional Note (Optional)">Ek Not (İsteğe Bağlı)</label>
-                <input id="delNote" type="text" data-tr-placeholder="Varsa kullanıcı kimliği veya not" data-en-placeholder="Optional UID or note" placeholder="Varsa kullanıcı kimliği veya not" />
+                <label for="delNote" data-tr="Ek Not (İsteğe Bağlı)" data-en="Note (Optional)">Ek Not (İsteğe Bağlı)</label>
+                <input id="delNote" name="Not" type="text" data-tr-placeholder="Varsa eklemek istediğin bilgi" data-en-placeholder="Any extra details" placeholder="Varsa eklemek istediğin bilgi" />
               </div>
             </div>
 
             <div class="form-actions">
-              <button type="submit" class="glossy-btn danger" data-tr="E-posta İle Silme Talebi Oluştur" data-en="Send Deletion Request via Email">E-posta İle Silme Talebi Oluştur</button>
-              <button type="button" id="copyDeleteRequest" class="glass-btn" data-tr="Talep Metnini Kopyala" data-en="Copy Request Text">Talep Metnini Kopyala</button>
+              <button type="submit" id="deleteSubmitBtn" class="glossy-btn danger" data-tr="Silme Talebi Gönder" data-en="Submit Deletion Request">Silme Talebi Gönder</button>
             </div>
-            <div id="deleteCopyToast" class="toast-inline" data-tr="Talep metni panoya kopyalandı — turksevm@gmail.com adresine gönderebilirsin." data-en="Request text copied to clipboard — send it to turksevm@gmail.com.">
-              Talep metni panoya kopyalandı — turksevm@gmail.com adresine gönderebilirsin.
-            </div>
+            <div id="deleteStatus" class="form-status" role="status" aria-live="polite"></div>
           </form>
         </article>
 
@@ -181,14 +175,10 @@
     <div class="container container-narrow">
       <div class="bento-card footer-card">
         <div class="footer-brand">
-          <span class="pixel-logo-badge" aria-hidden="true">
-            <span></span><span></span><span></span>
-            <span></span><span></span><span></span>
-            <span></span><span></span><span></span>
-          </span>
+          <img class="brand-logo-img" src="./assets/app-icon.png" alt="PixelArt Online" width="36" height="36" />
           <div>
             <strong>PixelArt Online</strong>
-            <small data-tr="© 2026 PixelArt Online • turksevm@gmail.com" data-en="© 2026 PixelArt Online • turksevm@gmail.com">© 2026 PixelArt Online • turksevm@gmail.com</small>
+            <small>© 2026 PixelArt Online • turksevm@gmail.com</small>
           </div>
         </div>
         <nav class="footer-links">
